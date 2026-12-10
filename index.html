@@ -80,7 +80,7 @@ section.block{padding-block:96px 24px}
 .head .mono{color:var(--mute)}
 
 /* about */
-.about{display:grid;grid-template-columns:1fr;gap:48px}
+.about{display:grid;grid-template-columns:1fr 1.3fr;gap:48px}
 .about .lead{font-family:var(--display);font-variation-settings:"wdth" 88;font-weight:600;font-size:clamp(26px,3.4vw,40px);line-height:1.12;margin:0;text-wrap:balance}
 .about .lead em{font-style:normal;color:var(--red)}
 .about .copy{display:flex;flex-direction:column;gap:16px;max-width:62ch;color:#d9d6d1}
@@ -111,8 +111,7 @@ section.block{padding-block:96px 24px}
 @media (max-width:860px){.xp-row{grid-template-columns:1fr;gap:12px}.xp-row .yr{font-size:60px}}
 
 /* projects */
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px}
-@media (max-width:1000px){.grid{grid-template-columns:1fr}}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 28px}
 .card{display:flex;flex-direction:column;gap:14px;text-decoration:none;min-width:0}
 .frame{position:relative;aspect-ratio:4/3;max-width:100%;overflow:hidden;background:var(--panel);border:1px solid var(--line)}
 .frame img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
@@ -124,7 +123,7 @@ section.block{padding-block:96px 24px}
 .card .meta{display:flex;align-items:center;gap:16px}
 .card .n{font-family:var(--display);font-variation-settings:"wdth" 62;font-weight:900;font-size:44px;line-height:.8}
 .card .t{flex:1;min-width:0}
-.card .t b{display:block;font-family:var(--display);font-variation-settings:"wdth" 92;font-weight:700;font-size:18px;text-transform:uppercase;line-height:1.1}
+.card .t b{display:block;font-family:var(--display);font-variation-settings:"wdth" 92;font-weight:700;font-size:20px;text-transform:uppercase;line-height:1.1}
 .card .t span{color:var(--mute);font-size:14px}
 .btn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:var(--red-ink);padding:10px 16px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
 .btn .arr{transition:transform .25s}
@@ -270,7 +269,7 @@ body.in-project #project{display:block;animation:rise .5s cubic-bezier(.2,.7,.2,
     <div class="wrap hero-grid">
       <h1 class="display"><span>Dylan</span><span class="stroke">Stone</span></h1>
       <div class="hero-side">
-        <p class="thesis">Economics taught me how people <i>should</i> choose. Brand is why they don't. <b>That's what I want to understand.</b></p>
+        <p class="thesis">Economics taught me how people <i>should</i> choose. Brand is why they don't. <b>I work in that gap.</b></p>
         <div class="hero-meta mono"><span>Brand strategy</span><span>Michigan '27</span><span>Based in New York + Ann Arbor</span></div>
       </div>
     </div>
@@ -286,10 +285,11 @@ body.in-project #project{display:block;animation:rise .5s cubic-bezier(.2,.7,.2,
     <div class="wrap">
       <div class="head"><h2 class="display">About</h2><span class="mono">Economics → Brand</span></div>
       <div class="about">
-        
+        <p class="lead">People pay more for a name they trust. They stay loyal to products that aren't objectively better. <em>That's the part of economics I couldn't stop thinking about.</em></p>
         <div class="copy">
-          <p>I'm a senior at the University of Michigan studying Economics with a minor in Entrepreneurship, graduating in May 2027. Branding has interested me since long before I knew what to call it. In high school, my cousin introduced me to A24, an independent film studio, and I found myself seeking out films because the studio had made them. I became fascinated by how a company could build an identity that made people connect with its work before even knowing what it was.</p>
-          <p>When I got to Michigan and studied economics, I found a framework for understanding how people make decisions, but I realized I was most interested in what drives those decisions beyond the numbers. Why will someone pay more for a name they trust or develop a strong attachment to a particular brand? I'd love to build a career understanding and creating those connections.</p>
+          <p>I'm an economics student at the University of Michigan, graduating in May 2027, and I'm building a career in brand strategy. I came to branding through an interest in the psychology behind decision-making. Economics gave me models for how people should choose, but real decisions rarely follow them. The gap between the model and the real choice is brand, and it's what I want to work on.</p>
+          <p>My internships pulled me steadily closer to that question: from the entertainment touring industry, to brand consistency across 150+ car dealerships, to an employer brand in one of the most regulated industries there is.</p>
+          <p>When I'm not working, I'm making things: designs, videos, and photos from wherever I've traveled.</p>
         </div>
       </div>
       <div class="facts">
@@ -351,7 +351,7 @@ body.in-project #project{display:block;animation:rise .5s cubic-bezier(.2,.7,.2,
           </div>
         </article>
         <article class="xp-row">
-          <div class="yr">23<sup>'</sup></div>
+          <div class="yr">24<sup>'</sup></div>
           <div>
             <h3>Tour Connection</h3>
             <div class="role mono">Summer Office Intern · Rochester, MI</div>
@@ -368,7 +368,7 @@ body.in-project #project{display:block;animation:rise .5s cubic-bezier(.2,.7,.2,
 
   <section class="block" id="work">
     <div class="wrap">
-      <div class="head"><h2 class="display">Projects</h2><span class="mono">3 projects · select one</span></div>
+      <div class="head"><h2 class="display">Projects</h2><span class="mono">2 projects · select one</span></div>
       <div class="grid" id="cards"></div>
     </div>
   </section>
@@ -446,40 +446,7 @@ const PROJECTS = [
     ]
   },
   {
-    id:"prime-air", n:"02", title:"Amazon Prime Air", sub:"Build or partner? · Business strategy",
-    kicker:"Strategy case study · Team project", role:"Researcher, writer, presenter", year:"2026", tools:"Market sizing, Five Forces, value chain, break-even model",
-    cover:{src:"img/primeair/slide-01.jpg",label:"Amazon Prime Air title slide",pos:"center",fit:"contain",bg:"#243746"},
-    hero:{src:"img/primeair/slide-01.jpg",label:"Amazon Prime Air Drone Delivery: In-House Development or Partnership?",ratio:16/9},
-    overviewTitle:"The question",
-    overview:[
-      "Amazon builds and flies its own delivery drones. Most of its competitors don't: Walmart works with Wing and Zipline, Uber partners with Zipline, and DoorDash mixes its own aircraft with outside providers.",
-      "<b>Should Amazon keep running its own flights, or buy flight operations from a specialist while keeping retail in-house?</b>"
-    ],
-    sections:[
-      {h:"What I did", p:[
-        "This was a four-person team project for ENTR 390, Management of Technology and Innovation. I researched and wrote the report's Introduction and Background and its Market Analysis, and I presented the opening section of our deck.",
-        "My sections traced how each era of Amazon's history built an asset Prime Air depends on, documented 13 years of the program's milestones and setbacks, sized the drone delivery market across three forecasts, and compared Amazon's model with Wing, Zipline, and DoorDash."
-      ]},
-      {h:"What I found", p:[
-        "<b>The market is growing, but profits are unproven.</b> Three forecasts put drone delivery at roughly $0.6–2 billion today, growing 20–40% a year, yet none of the major specialists reports drone delivery profits.",
-        "<b>Partnerships are scaling faster.</b> Walmart's drone program passed 2 million deliveries, and Zipline reported more than 1 million in Dallas–Fort Worth alone in 2026. Each specialist pairs with a retailer that brings customers and steady demand.",
-        "<b>Demand has to be judged one site at a time.</b> With a roughly 7.5-mile service radius, a \"500 cities\" goal says little about profit. I modeled site demand as eligible households × adoption rate × orders per household × completion rate, which shows how much repeat use decides whether a location works."
-      ], media:{type:"album",items:[
-        {src:"img/primeair/slide-02.jpg",label:"Amazon's evolution built the assets behind Prime Air (my section)",ratio:16/9},
-        {src:"img/primeair/slide-07.jpg",label:"Our question: who should operate the flights?",ratio:16/9},
-        {src:"img/primeair/slide-11.jpg",label:"Value chain: aircraft are one part of the service",ratio:16/9},
-        {src:"img/primeair/slide-18.jpg",label:"Break-even: in-house pays off above ~40,000 deliveries per site",ratio:16/9},
-        {src:"img/primeair/slide-20.jpg",label:"Recommended boundary: retain retail, test aviation",ratio:16/9}
-      ]}},
-      {h:"What we recommended", p:[
-        "Keep checkout, fulfillment, and the customer relationship in-house, and test a specialist for flight operations through a capped 12-month pilot with success measures agreed in advance.",
-        "Own the flights only where a site can pass roughly 40,000 deliveries a year, the break-even point in our illustrative one-site model. Below that, a partner costs less.",
-        '<button class="btn" type="button" data-reader="primeair">Read my report sections <span class="arr">→</span></button>'
-      ]}
-    ]
-  },
-  {
-    id:"graphic-design", n:"03", title:"Graphic Design", sub:"ARTDES 176 · University of Michigan",
+    id:"graphic-design", n:"02", title:"Graphic Design", sub:"ARTDES 176 · University of Michigan",
     kicker:"Coursework", role:"Designer", year:"2026", tools:"Adobe Illustrator",
     cover:{src:"img/gd-gull-collage.jpg",label:"Gull collage from the Madeira page of the travel album",pos:"center"},
     hero:ALBUM[0],
@@ -492,7 +459,6 @@ const PROJECTS = [
 ];
 const DOCS = {
   a24:{title:"A24 SWOT Analysis", pages:["img/docs/a24-1.jpg","img/docs/a24-2.jpg","img/docs/a24-3.jpg"]},
-  primeair:{title:"Amazon Prime Air · Report Sections 2 and 4", pages:[1,2,3,4,5,6,7].map(i=>`img/docs/primeair-${i}.jpg`)},
   resume:{title:"Dylan Stone · Resume", pages:["img/docs/resume-1.jpg"]}
 };
 
@@ -500,7 +466,7 @@ const DOCS = {
 const $ = s => document.querySelector(s);
 function frame(m={}, cls="", extra=""){
   const st = [m.ratio?`aspect-ratio:${m.ratio}`:"", m.bg?`background:${m.bg}`:""].filter(Boolean).join(";");
-  const img = m.html ? m.html : m.src ? `<img src="${m.src}" alt="${m.label||""}" loading="lazy" style="object-position:${m.pos||"center"};${m.fit?"object-fit:"+m.fit:""}">` : `<div class="ph"><span class="mono">${m.label||"Image"}</span></div>`;
+  const img = m.html ? m.html : m.src ? `<img src="${m.src}" alt="${m.label||""}" loading="lazy" style="object-position:${m.pos||"center"}">` : `<div class="ph"><span class="mono">${m.label||"Image"}</span></div>`;
   return `<div class="frame ${cls}" style="${st}" ${extra}>${img}<span class="wipe" aria-hidden="true"></span></div>`;
 }
 
